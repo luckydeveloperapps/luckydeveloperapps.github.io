@@ -28,12 +28,13 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Apk Share: Bluetooth &amp; WiFi (shown in the app as “Wifi Share”) · Last updated: 10 November 2026</p>
+<p class="updated">Apk Share: Bluetooth &amp; WiFi (shown in the app as “Wifi Share”) · Last updated: 22 November 2026</p>
 
 <div class="summary">
   <strong>In short</strong>
   <ul>
     <li>Your files are shared directly between devices. We never upload them to our servers – we do not run servers that receive your content.</li>
+    <li>Online play (Wi-Fi Games → Play online) is the one feature that uses the internet. It runs on Google Firebase, signs you in anonymously, shows everyone by an automatic name and has no chat. Game moves pass through it and are deleted as soon as they arrive (section 3.1).</li>
     <li>The app shows ads (Google AdMob) and uses Google Firebase Analytics and Firebase Crashlytics, which collect device identifiers (including the advertising ID), usage statistics and crash reports.</li>
     <li>In the EEA, the UK and Switzerland, ads are personalised only with your consent, which you can change at any time in the app menu → <em>Ad privacy settings</em>.</li>
     <li>No account is needed, and we do not sell your personal data.</li>
@@ -55,7 +56,19 @@
 </ul>
 
 <h2>3. Sharing between devices</h2>
-<p>Files, messages and game moves travel directly between devices over Wi-Fi Direct, a hotspot, Bluetooth, your local network or Google Nearby Connections – never through our servers. Whoever you connect with receives what you send, so connect only with people you trust. Web Share and PC Sync make the files you pick available to browsers on your local network while they are running, and casting sends the media you pick to the TV you choose.</p>
+<p>Files, messages and game moves travel directly between devices over Wi-Fi Direct, a hotspot, Bluetooth, your local network or Google Nearby Connections – never through our servers. Whoever you connect with receives what you send, so connect only with people you trust; in chat you can block or report anyone. A report reaches us only if you send it from your own email app, and it includes the reported message. Web Share and PC Sync make the files you pick available to browsers on your local network while they are running, and casting sends the media you pick to the TV you choose. The one exception is online play (3.1).</p>
+
+<h3>3.1 Online play</h3>
+<p>Online play (Wi-Fi Games → Play online) lets you play the games over the internet. It runs on Google Firebase (Realtime Database, Authentication and App Check) in a project we manage:</p>
+<ul>
+  <li><strong>Anonymous sign-in</strong> – the app gets a random Firebase user ID, not linked to your name, email address or phone number.</li>
+  <li><strong>Automatic names, no chat</strong> – everyone online is shown by an automatic name such as “Swift Fox 42”. Your chat name is never sent online, and online rooms have no chat: no messages, voice messages, photos or files.</li>
+  <li><strong>Game moves</strong> – while you play, the moves pass through the database between the players' phones and are deleted as soon as they arrive. A room and everything in it is deleted when it closes.</li>
+  <li><strong>Room list</strong> – open rooms are listed for their game with the host's automatic name and the number of players. A room password never leaves your phone: only a scrambled code made from it is sent.</li>
+  <li><strong>Traffic totals</strong> – the app keeps daily and monthly totals of online traffic, with no personal data, to stay within the service's free limits.</li>
+  <li><strong>App Check</strong> – asks Google Play to confirm that the app is genuine, so that modified copies cannot use the service.</li>
+  <li><strong>Your IP address</strong> – Google processes it to connect you, under the Google Privacy Policy.</li>
+</ul>
 
 <h2>4. Data collected by third-party services</h2>
 <div class="table-wrap">
@@ -67,6 +80,7 @@
   <tr><td>Firebase Crashlytics</td><td>Crash reports, device state and an installation ID</td><td>Finding and fixing crashes</td></tr>
   <tr><td>Google Play Billing</td><td>Whether you bought “Remove Ads” (payment details stay with Google)</td><td>Processing your purchase</td></tr>
   <tr><td>Google Play services</td><td>Device and connection information</td><td>Nearby Connections and ML Kit features</td></tr>
+  <tr><td>Google Firebase Realtime Database, Authentication and App Check</td><td>A random anonymous user ID, the game moves of an online game (deleted on arrival), your online room's listing, an app integrity check and your IP address – only when you play online</td><td>Online play (section 3.1)</td></tr>
   <tr><td>ipinfo.io and Cloudflare</td><td>Your IP address – only when you start these tools</td><td>The “my public IP” lookup and the internet speed test</td></tr>
 </table>
 </div>
@@ -78,7 +92,7 @@
   <li><strong>Location and nearby devices</strong> – Android requires them to find nearby devices over Wi-Fi and Bluetooth. We do not collect or store your location.</li>
   <li><strong>Storage, media and all-files access</strong> – to browse, share and manage your files.</li>
   <li><strong>Camera</strong> – QR codes, document scanning and the heart-rate tool.</li>
-  <li><strong>Microphone</strong> – voice messages, screen recording with sound, the sound meter and amplifier, and sound pairing; used only while you use one of these features.</li>
+  <li><strong>Microphone</strong> – voice messages, screen recording with sound, the sound meter and sound pairing; used only while you use one of these features.</li>
   <li><strong>Contacts</strong> – phone migration, PC sync and sharing contacts.</li>
   <li><strong>Installed apps, usage access and app installation</strong> – the app manager, app insights and installing apps you receive.</li>
   <li><strong>Notifications</strong> – transfer progress.</li>
@@ -98,7 +112,7 @@
 </ul>
 
 <h2>8. Data retention and deletion</h2>
-<p>We do not run servers that store your data. Data on your device stays there until you delete it or uninstall the app. Google keeps analytics, crash and advertising data for limited periods under its own retention policies. To ask for deletion of analytics data linked to your device, email us.</p>
+<p>We do not run servers that store your data. Data on your device stays there until you delete it or uninstall the app. Online play keeps no game data after a game: moves are deleted as they arrive and a room when it closes (only the traffic totals, which hold no personal data, remain). Its anonymous user ID stays in Firebase Authentication until you email us to delete it. Google keeps analytics, crash and advertising data for limited periods under its own retention policies. To ask for deletion of analytics data linked to your device, email us.</p>
 
 <h2>9. International transfers</h2>
 <p>Google, ipinfo.io and Cloudflare may process data in countries other than yours, including the United States, under their own safeguards.</p>
