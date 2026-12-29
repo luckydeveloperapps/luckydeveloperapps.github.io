@@ -28,14 +28,14 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Apk Share: Bluetooth &amp; WiFi (shown in the app as “Wifi Share”) · Last updated: 22 November 2026</p>
+<p class="updated">Apk Share: Bluetooth &amp; WiFi (shown in the app as “Wifi Share”) · Last updated: 28 December 2026</p>
 
 <div class="summary">
   <strong>In short</strong>
   <ul>
     <li>Your files are shared directly between devices. We never upload them to our servers – we do not run servers that receive your content.</li>
     <li>Online play (Wi-Fi Games → Play online) is the one feature that uses the internet. It runs on Google Firebase, signs you in anonymously, shows everyone by an automatic name and has no chat. Game moves pass through it and are deleted as soon as they arrive (section 3.1).</li>
-    <li>The app shows ads (Google AdMob) and uses Google Firebase Analytics and Firebase Crashlytics, which collect device identifiers (including the advertising ID), usage statistics and crash reports.</li>
+    <li>The app shows ads (Google AdMob and the advertising companies that bid through it, section 4) and uses Google Firebase Analytics and Firebase Crashlytics, which collect device identifiers (including the advertising ID), usage statistics and crash reports.</li>
     <li>In the EEA, the UK and Switzerland, ads are personalised only with your consent, which you can change at any time in the app menu → <em>Ad privacy settings</em>.</li>
     <li>No account is needed, and we do not sell your personal data.</li>
   </ul>
@@ -70,28 +70,31 @@
   <li><strong>Your IP address</strong> – Google processes it to connect you, under the Google Privacy Policy.</li>
 </ul>
 
+<h3>3.2 Network tools</h3>
+<p>Network Scanner and the Wi-Fi mode of the Hidden Camera Detector look for devices on the Wi-Fi network you are connected to, only when you start a scan. They ask each device on that network which common services it answers on (for example a web page or a video stream) and read the names devices announce on it. The results stay on your phone (Network Scanner keeps a scan history there) and are never sent to us or to anyone else: the scan does not leave your local network. The network health check also tests the connection to Google and Cloudflare (section 4).</p>
+
 <h2>4. Data collected by third-party services</h2>
 <div class="table-wrap">
 <table>
   <tr><th>Service</th><th>What it processes</th><th>Why</th></tr>
-  <tr><td>Google AdMob</td><td>Advertising ID, IP address (approximate location), device and app information, ad interactions</td><td>Showing and measuring ads and preventing fraud. In the EEA, the UK and Switzerland, ads are personalised only with your consent.</td></tr>
+  <tr><td>Google AdMob</td><td>Advertising ID, IP address (approximate location), device and app information, ad interactions</td><td>Showing and measuring ads and preventing fraud. To fill an ad space, AdMob passes some of this data (such as the advertising ID, the full or shortened IP address and device information) to the advertising companies that bid to show an ad. In the EEA, the UK and Switzerland, ads are personalised only with your consent.</td></tr>
   <tr><td>Google User Messaging Platform</td><td>Your consent choices and region</td><td>Asking for and storing your ad consent (EEA, UK, Switzerland)</td></tr>
   <tr><td>Google Analytics for Firebase</td><td>A random app instance ID, device model, Android version, language, country, the features and screens used, and the advertising ID where permitted</td><td>Understanding how the app is used, to improve it</td></tr>
   <tr><td>Firebase Crashlytics</td><td>Crash reports, device state and an installation ID</td><td>Finding and fixing crashes</td></tr>
   <tr><td>Google Play Billing</td><td>Whether you bought “Remove Ads” (payment details stay with Google)</td><td>Processing your purchase</td></tr>
   <tr><td>Google Play services</td><td>Device and connection information</td><td>Nearby Connections and ML Kit features</td></tr>
   <tr><td>Google Firebase Realtime Database, Authentication and App Check</td><td>A random anonymous user ID, the game moves of an online game (deleted on arrival), your online room's listing, an app integrity check and your IP address – only when you play online</td><td>Online play (section 3.1)</td></tr>
-  <tr><td>ipinfo.io and Cloudflare</td><td>Your IP address – only when you start these tools</td><td>The “my public IP” lookup and the internet speed test</td></tr>
+  <tr><td>ipinfo.io, Cloudflare and Google</td><td>Your IP address – only when you start these tools</td><td>The “my public IP” lookup (ipinfo.io), the internet speed test (Cloudflare) and the network health check (Google and Cloudflare)</td></tr>
 </table>
 </div>
-<p>These providers process data under their own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://ipinfo.io/privacy-policy">ipinfo.io Privacy Policy</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
+<p>These providers process data under their own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, <a href="https://support.google.com/admob/answer/9012903">Google's list of advertising technology providers</a> (with links to their own policies), <a href="https://ipinfo.io/privacy-policy">ipinfo.io Privacy Policy</a> and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
 <h2>5. Permissions</h2>
 <p>The app asks for a permission only when a feature needs it, and you can revoke any permission in Android settings.</p>
 <ul>
   <li><strong>Location and nearby devices</strong> – Android requires them to find nearby devices over Wi-Fi and Bluetooth. We do not collect or store your location.</li>
   <li><strong>Storage, media and all-files access</strong> – to browse, share and manage your files.</li>
-  <li><strong>Camera</strong> – QR codes, document scanning and the heart-rate tool.</li>
+  <li><strong>Camera</strong> – QR codes, document scanning, the heart-rate tool, the hidden camera detector's infrared view and the protractor's camera view (its picture is not saved or sent).</li>
   <li><strong>Microphone</strong> – voice messages, screen recording with sound, the sound meter and sound pairing; used only while you use one of these features.</li>
   <li><strong>Contacts</strong> – phone migration, PC sync and sharing contacts.</li>
   <li><strong>Installed apps, usage access and app installation</strong> – the app manager, app insights and installing apps you receive.</li>
